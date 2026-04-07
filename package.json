@@ -1,0 +1,13 @@
+{
+  "name": "azubi-scraper",
+  "version": "1.0.0",
+  "description": "Web scraper for azubi.de to extract emails",
+  "main": "scraper.js",
+  "scripts": {
+    "start": "node scraper.js"
+  },
+  "dependencies": {
+    "puppeteer": "^21.0.0",
+    "xlsx": "^0.18.5"
+  }
+}
